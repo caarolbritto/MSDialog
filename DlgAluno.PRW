@@ -1,6 +1,6 @@
 #Include "PROTHEUS.CH"
 /*
-Tela MSDialog - cadastro de Alunos
+Tela MSDialog - Tela simples de Cadastro de Alunos
 */
 User Function DlgAluno()
 //Local oButton1
@@ -25,7 +25,7 @@ Private cGet5 := space(100)
 
 Static oDlg
 
-  DEFINE MSDIALOG oDlg TITLE "Cadastro de Alunos" FROM 000, 000  TO nAltura, nLargura COLORS ( 0, 128, 128 ), 16777215 PIXEL
+  DEFINE MSDIALOG oDlg TITLE "Cadastro de Alunos" FROM 000, 000  TO nAltura, nLargura COLORS 0, 16777215 PIXEL
 
     @ 015, 011 SAY oSay1 PROMPT "Codigo do aluno" SIZE 057, 010 OF oDlg COLORS 0, 16777215 PIXEL
     @ 035, 011 SAY oSay2 PROMPT "Nome do aluno" SIZE 048, 010 OF oDlg COLORS 0, 16777215 PIXEL
@@ -62,7 +62,7 @@ Static Function fGRAVA()
         SZ2->(MsUnlock()) //destrava a tabela
         MsgInfo("Registro gravado com sucesso!", "Atencao!")
     
-        //ConfirmSx8() funcaoo que confirma a proxima numeracao
+        //ConfirmSx8() funcao que confirma a proxima numeracao
     Else
         MsgInfo("Nao foi possivel fazer a operacao!", "Atencao!")
     EndIf
